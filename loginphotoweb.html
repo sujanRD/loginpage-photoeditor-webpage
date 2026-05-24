@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)http://127.0.0.1:5500/Documents/HTML%202ndbasics/loginpagephotoeditweb.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>sujan</title>
+        <style>
+            body{
+                background-size: 300% 300%;
+                background: linear-gradient(-55deg,rgb(59, 59, 251),rgb(236, 116, 116),rgb(120, 231, 120),rgb(243, 243, 124));
+                background-color: rgb(220, 241, 101);
+                
+                justify-content: center;
+                padding: 50px;   
+            }
+            #main{display: grid;
+                grid-template-columns:30% 30%; 
+            justify-content: center;}
+            button:hover{ border-radius: 10px;
+                   transform: scale(1.2);}
+            
+            #first{
+                background-color: rgb(246, 204, 251);
+               border-radius: 30px;
+               border-style:groove;
+               border-width: 5px;
+               padding: 5-px;
+               display: flex ;
+               flex-direction: column;
+               align-items: center;
+               justify-content: center;
+               height: 500px;
+               transform: scale(1.02);
+               animation: bo 2s infinite;
+            }
+            #head{display: flex;
+              flex-direction:row;
+              justify-content:right ;
+              background-color: rgb(57, 56, 56);
+              gap: 80px;
+              color: aliceblue;
+              size: 500px;
+             }
+
+            a{color: aliceblue;}
+            #second{
+                background-color: rgb(186, 177, 249);
+                border-style:groove;
+                border-width: 5px;
+                border-radius: 30px;
+                animation: bo 2s infinite;
+                display: flex ;
+                flex-direction: column;
+                justify-content:center;
+                align-items: center;
+                
+            }
+            @keyframes bo{ 0%{border-color: aquamarine;}
+             50%{border-color: rgb(48, 113, 243);}
+             100%{border-color: rgb(243, 112, 199);}
+                   }
+            h2{
+                animation:  glow 2s infinite;
+            }
+            @keyframes glow{0%{transform: scale(1);}
+                         0%{transform: scale(1.1);}
+                        0%{transform: scale(1.2);}}
+            
+            #f{background-color: aqua; border-radius: 8px;}
+            #s{background-color: rgb(248, 130, 123); border-radius: 8px;}
+            #t{background-color: rgb(210, 91, 246); border-radius: 8px ; color: aliceblue;}
+            #photo{padding: 2000px;
+                
+              text-align: center;
+               }
+            #last{background-color: rgb(59, 55, 55);
+            color: aliceblue;
+          background-size: 500px;
+        padding: 10px;
+          text-align: center;
+        }
+        #con{ display: flex;
+        justify-content: center;
+        align-items: center;
+       flex-direction: column;}
+        #map{padding: 50px;}
+        #lis{ display: flex;
+          justify-content: start;
+          flex-flow: column;
+           padding: 40px;}
+        </style>
+    </head>
+    <body>
+        <div id="head"><a href="http://127.0.0.1:5500/Desktop/">Home</a>
+            <a href="http://127.0.0.1:5500/Pictures/sujanpics.mp4">About</a>
+            <a href="https://instagram/sujan._.reddy">Contact</a>
+        
+        
+        </div>
+        <div><h1>®️SujanCraft Studio</h1>
+        <h3>Photo Editor Website</h3></div>
+        <div id="main">
+        <div id="first"><h2 id="login">Login</h2><br>
+        <form>
+            <p><label for="text">Name</label>
+            <input type="text" placeholder="enter your name"></p>
+            <p><label for="email">Email</label>
+            <input type="email" placeholder="enter your email"></p>
+            <p><label for="password">password</label>
+            <input type="password" placeholder="enter correct password"></p>
+            <button type="submit" id="f">submit</button>
+            <button type="reset" id="s">reset</button>
+
+
+        </form></div>
+        <div id="second">
+          <h2>Create Account</h2><br>
+          <p>Start your journey with us</p><br>
+          <button id="t"> <a href="http://127.0.0.1:5500/Documents/HTML%202ndbasics/loginpagephotoeditweb.html#">Sign In</a></button>
+        </div>
+        
+        <div id="Photo"><h4>Free plans,login and enjoy one month</h4><br>
+            <img src="./loginphotoweb_files/job photo.jpeg" height="80%" width="80%">
+        </div>
+        <div><h3></h3><h1 id="map">🗺️</h1> it's already spread all over wold<br>login now and get beautifull pictures</div><br>
+        <div id="con"><h3>Transform Your Photos in Seconds,in this colorfull website</h3><br>
+            <p>Welcome to sujancraft Studio-- <br>a simple and powerfull online photo editor<br>
+            designed for everyone freely for a month,<br>Edit your pictures with ease using filters,brigthness controls<br>
+        ,contrast adjustments,cropping tools,and more<br> --all directly in your browser </p>
+        </div><br>
+        <div id="lis"><h3>Features</h3><br>
+         <ul><l><h1>🎨</h1>beautifull photo filters</l>
+        <l><h1>✨</h1>Brightness &amp; Contrast adjustment</l>
+        <l><h1>🔍</h1>Zoom and crop tools</l>
+        <l><h1>📲</h1>Mobile frindly design</l>
+        <l><h1>👌</h1>Fast and super editor</l></ul></div><br>
+        <div id="last"><p>Contact : +91 9740915433<br>
+                    Email : sujan@gmail.com</p></div>
+
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</div></body></html>
